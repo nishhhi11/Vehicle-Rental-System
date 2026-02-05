@@ -1,0 +1,26 @@
+Car Swift
+1500 Rented
+Car Hyundai i20
+2500 Rented
+Car Honda City
+2800 Available
+Car Skoda Slavia
+1700 Rented
+Car Toyota Innova
+2800 Available
+Car BMW 
+4000 Rented
+Car Mercedes
+4000 Available
+Bike Activa
+500 Rented
+Bike Yamaha 
+1500 Available
+Bike Bajaj Pulsar
+110 Available
+Bike Bajaj Pulsar
+1100 Available
+Bike Hero Splendor
+1400 Available
+Bike Royal Enfield Classic 350
+1300 Available
